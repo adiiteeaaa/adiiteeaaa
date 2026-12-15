@@ -1,10 +1,9 @@
-<p align="center">
-  <img src="YOUR-IMAGE-LINK" alt="profile banner" width="100%">
-</p>
-
 <h1 align="center">Aditi</h1>
 <p align="center">UI/UX Designer · Full-Stack Developer</p>
 
+<p align="center">
+  <img src="./Banner.png" alt="profile banner" width="100%">
+</p>
 ---
 
 ### About
