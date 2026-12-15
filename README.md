@@ -7,10 +7,10 @@
 <p align="center">Design-minded developer. Developer-minded designer.</p>
 
 <p align="center">
-  <a href="https://pxlrstudio.com"><img src="./assets/pxlr.svg" height="36" alt="PXLR Studio" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="https://x.com/adiiteeaaaa"><img src="./assets/x.svg" height="36" alt="X" /></a>
-  <a href="https://instagram.com/YOUR-INSTAGRAM"><img src="./assets/instagram.svg" height="36" alt="Instagram" /></a>
+  <a href="https://pxlrstudio.com"><img src="./pxlr.svg" height="36" alt="PXLR Studio" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="./linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="https://x.com/adiiteeaaaa"><img src="./x.svg" height="36" alt="X" /></a>
+  <a href="https://instagram.com/YOUR-INSTAGRAM"><img src="./instagram.svg" height="36" alt="Instagram" /></a>
 </p>
 
 <br>
@@ -34,22 +34,22 @@ I care about the details people notice and the engineering they don't. I enjoy t
 ## Toolkit
 
 <p align="center"><sub>DESIGN</sub></p>
-<p align="center"><img src="./assets/design.svg" width="100%" alt="Design: Figma, Photoshop, Illustrator, XD, After Effects, Premiere Pro" /></p>
+<p align="center"><img src="./design.svg" width="100%" alt="Design: Figma, Photoshop, Illustrator, XD, After Effects, Premiere Pro" /></p>
 
 <p align="center"><sub>LANGUAGES</sub></p>
-<p align="center"><img src="./assets/languages.svg" width="100%" alt="Languages: JavaScript, TypeScript, Python, C++, Java, HTML, CSS" /></p>
+<p align="center"><img src="./languages.svg" width="100%" alt="Languages: JavaScript, TypeScript, Python, C++, Java, HTML, CSS" /></p>
 
 <p align="center"><sub>FRONTEND</sub></p>
-<p align="center"><img src="./assets/frontend.svg" width="100%" alt="Frontend: React, Next.js, Redux, Tailwind, Sass, Bootstrap, Vite" /></p>
+<p align="center"><img src="./frontend.svg" width="100%" alt="Frontend: React, Next.js, Redux, Tailwind, Sass, Bootstrap, Vite" /></p>
 
 <p align="center"><sub>BACKEND</sub></p>
-<p align="center"><img src="./assets/backend.svg" width="100%" alt="Backend: Node.js, Express, FastAPI, Django, Flask" /></p>
+<p align="center"><img src="./backend.svg" width="100%" alt="Backend: Node.js, Express, FastAPI, Django, Flask" /></p>
 
 <p align="center"><sub>DATABASES</sub></p>
-<p align="center"><img src="./assets/databases.svg" width="100%" alt="Databases: PostgreSQL, MySQL, SQLite, MongoDB, Redis, Firebase" /></p>
+<p align="center"><img src="./databases.svg" width="100%" alt="Databases: PostgreSQL, MySQL, SQLite, MongoDB, Redis, Firebase" /></p>
 
 <p align="center"><sub>WORKFLOW</sub></p>
-<p align="center"><img src="./assets/workflow.svg" width="100%" alt="Workflow: Git, GitHub, Docker, Linux, Bash, Postman, npm, pnpm, Vercel, Netlify, VS Code" /></p>
+<p align="center"><img src="./workflow.svg" width="100%" alt="Workflow: Git, GitHub, Docker, Linux, Bash, Postman, npm, pnpm, Vercel, Netlify, VS Code" /></p>
 
 <br>
 
