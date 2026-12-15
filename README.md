@@ -19,7 +19,7 @@
 
 I'm a Computer Science graduate from **BIT Durg**, currently designing and developing at [**PXLR Studio**](https://pxlrstudio.com).
 
-I care about the details people notice and the engineering they don't. I enjoy taking ideas from a blank canvas to a working product: intuitive interfaces, visual identities and full-stack applications.
+I care about the details people notice and the engineering they don't. I enjoy taking ideas from a blank canvas to a working product : intuitive interfaces, visual identities and full-stack applications.
 
 <br>
 
