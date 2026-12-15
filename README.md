@@ -4,13 +4,15 @@
 <p align="center">
   <img src="./Banner.png" alt="profile banner" width="100%">
 </p>
----
 
 ### About
 
-- CSE graduate from BIT Durg
-- My sidequest got lil serious: I design brand assets now, at [pxlrstudio.com](https://pxlrstudio.com)
-- Built a sign language translation bot with a 3D avatar, and Task Note, an Excalidraw-like app
+I like working on both sides of a product: how it looks and feels, and what makes it run underneath.
+
+**`v1.0`** &nbsp; CSE graduate from BIT Durg, where curiosity turned into building things<br>
+**`v2.0`** &nbsp; UI/UX designer and full-stack developer, taking ideas from first screen to working app<br>
+**`v3.0`** &nbsp; My sidequest: I now design brand assets at [pxlrstudio.com](https://pxlrstudio.com)
+
 
 ### Tools
 
@@ -31,6 +33,8 @@
 </p>
 
 ### Connect
+
+Say hi.
 
 <p>
 <a href="https://x.com/adiiteeaaaa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/ph/x-logo.svg?color=%23ffffff"><img src="https://api.iconify.design/ph/x-logo.svg?color=%23000000" width="32" height="32" alt="X"></picture></a>
