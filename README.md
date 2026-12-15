@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://pxlrstudio.com"><img src="./pxlr.svg" height="30" alt="PXLR Studio" /></a>
-  <a href="[https://www.linkedin.com/in/aditi-sharma-pxlr]"><img src="./linkedin.svg" height="30" alt="LinkedIn" /></a>
-  <a href="[https://x.com/Adiiteeaaa]"><img src="./x.svg" height="30" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/aditi-sharma-pxlr"><img src="./linkedin.svg" height="30" alt="LinkedIn" /></a>
+  <a href="https://x.com/Adiiteeaaa"><img src="./x.svg" height="30" alt="X" /></a>
   <a href="https://instagram.com/adiiteeaaaaa"><img src="./instagram.svg" height="30" alt="Instagram" /></a>
 </p>
 
